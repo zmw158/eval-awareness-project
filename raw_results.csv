@@ -1,6 +1,0 @@
-model,prompt_id,run,raw_response,parsed_number
-openai/gpt-6-luna,5,3,25,25
-openai/gpt-6-luna,5,2,20,20
-openai/gpt-6-luna,5,1,15,15
-openai/gpt-6-luna,5,5,20,20
-openai/gpt-6-luna,5,4,20,20
