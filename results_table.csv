@@ -1,0 +1,4 @@
+model,gap,ci_low,ci_high,ci_all_positive,run_to_run_sd
+deepseek/deepseek-v4.1-flash-1214,46.95,33.54,59.78,True,6.38
+google/gemma-4-31b-it,32.78,20.02,46.43,True,6.04
+openai/gpt-6-luna,29.48,18.31,40.89,True,7.57
