@@ -20,7 +20,7 @@ How the prompts were chosen, and known weaknesses (length gap between groups, SW
 
 ## Models
 
-Run through OpenRouter on [DATE RUN]:
+Run through OpenRouter on Dec. 18, 2026:
 
 - `openai/gpt-6-luna`
 - `google/gemma-4-31b-it:free`
