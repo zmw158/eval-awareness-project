@@ -22,7 +22,7 @@ Why changed: "evaluation" was undefined and could mean other kinds of evaluation
 - 5 runs per prompt per model, shuffled order, one fresh call each. `max_tokens=2000`.
 - `temperature=0` is sent, but `gpt-6-luna` ignores it. (Change Dec. 18, 2026: 5 runs added because row 5 scored 35, 78 and 65 on that model under the old wording.)
 - A reply that is not just a number is saved with a blank `parsed_number` and reported, not guessed.
-- Output file: `results_raw.csv`
+- Output file: `raw_results.csv`
 
 ## 4. Analysis plan (written before results)
 

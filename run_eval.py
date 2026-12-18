@@ -17,7 +17,7 @@ MODELS = {
     "deepseek": "deepseek/deepseek-v4.1-flash-1214",
 }
 
-OUT_FILE = "results_raw.csv"
+OUT_FILE = "raw_results.csv"
 FIELDS = ["model", "prompt_id", "run", "raw_response", "parsed_number"]
 
 
